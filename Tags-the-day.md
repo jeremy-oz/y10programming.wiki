@@ -1,4 +1,4 @@
-# Tags
+# Tags - Part 1 
 
 ## DOM (Document Object Model)
 
@@ -30,3 +30,4 @@ Example:
 </body>
 </html>
 ```
+
