@@ -1,4 +1,4 @@
-# Tags 2 Syntax
+# Tags 2 - Syntax
 
 ## Basics
 
