@@ -7,5 +7,5 @@ Welcome to the Y10 Web Design wiki!
 [Tags the day](Tags-the-day)
 
 
-Milestone 1
-[A basic web site]
+**Milestone 1**
+[My Online CV]
