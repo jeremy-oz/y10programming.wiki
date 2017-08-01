@@ -4,6 +4,7 @@ Welcome to the Y10 Web Design wiki!
 
 [My first web page.](http://y10programming.alkira.school/firstpage.html)
 
+[Tags the day]()
 
 
 Milestone 1
