@@ -1,8 +1,8 @@
 # Tags - Part 2
 
-## Syntax
+# Syntax
 
-### Basics
+## Basics
 
 * Start and closing tags
 ```
@@ -14,7 +14,8 @@
 * Attributes
     1. Important attributes: Block v Inline
 
-### Common tags
+## Common tags
+
 * Headings (block)
   * Don't use them to control the look of the headings.
 
@@ -39,10 +40,12 @@ No ~~<p>outer paragraph<p>inner paragraph</p></p>~~
 ```
 
 
-### More tags
+## More tags
+
+### Ordered lists
 
 ```
-Order lists
+Ordered lists
 
 <ol>
   <li>Adelaide Crows</li>
@@ -56,6 +59,7 @@ Order lists
   <li>GWS Giants<li>
 </ol>
 
+### Unordered lists
 
 ```
 Sport I do:
@@ -71,8 +75,11 @@ Sport I do:
   <li>Basketball</li>
 </ul>
 
+### Link breaks
+
+Empty lines will not create line breaks. You need to use br.
+
 ```
-linebreak
 <br/>
 ```
 
