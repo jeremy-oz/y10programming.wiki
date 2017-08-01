@@ -14,7 +14,8 @@
 ```
 * Body: content
 
-* Example:
+Example:
+
 ```html5
 <!DOCTYPE html>
 <html>
