@@ -77,3 +77,5 @@
        width="200%"
        <figcaption>Western Bulldogs Player</figcaption>
 </figure>
+
+### Resize pictures
