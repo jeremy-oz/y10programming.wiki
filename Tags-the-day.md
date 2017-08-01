@@ -6,9 +6,11 @@
 
 * Doctype: <!DOCTYPE html>
 * Head: metadata, not displayed
+
     <title>Web Design is awesome!!!</title>
     <script src="javascript.js"></script>
     <link href="style.css" rel="stylesheet">
+
 * Body: content
 
 * Example:
