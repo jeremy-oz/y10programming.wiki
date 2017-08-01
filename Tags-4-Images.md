@@ -25,8 +25,7 @@
 </figure>
 ```
 <figure>
-  <img src="http://s.afl.com.au/staticfile/AFL%20Tenant/WesternBulldogs/Player%20Profiles/2017%20-%20Profiles/JONG%20Lin.png
-"
+  <img src="http://s.afl.com.au/staticfile/AFL%20Tenant/WesternBulldogs/Player%20Profiles/2017%20-%20Profiles/JONG%20Lin.png"
        alt="JONG Lin"
        <figcaption>Western Bulldogs Player</figcaption>
 </figure>
