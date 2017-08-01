@@ -86,6 +86,21 @@ Empty lines will not create line breaks. You need to use br.
 ### Images (inline)
 
 ```
-<img src="https://www.scientificamerican.com/sciam/cache/file/00C26211-1929-48CB-86D89EC8243D933E.jpeg?w=590&h=393&5C447521-B90C-481D-8709A9E1F2513625" />
+<img src="https://www.scientificamerican.com/sciam/cache/file/00C26211-1929-48CB-86D89EC8243D933E.jpeg" />
 ```
-<img src="https://www.scientificamerican.com/sciam/cache/file/00C26211-1929-48CB-86D89EC8243D933E.jpeg?w=590&h=393&5C447521-B90C-481D-8709A9E1F2513625" />
+<img src="https://www.scientificamerican.com/sciam/cache/file/00C26211-1929-48CB-86D89EC8243D933E.jpeg" />
+
+* more attributes
+```
+<img  
+alt="Discovery of Gravity Waves"
+title="Gravity Wave"
+class="science"
+src="https://www.scientificamerican.com/sciam/cache/file/00C26211-1929-48CB-86D89EC8243D933E.jpeg" />
+```
+<img  
+alt="Discovery of Gravity Waves"
+title="Gravity Wave"
+class="science"
+src="https://www.scientificamerican.com/sciam/cache/file/00C26211-1929-48CB-86D89EC8243D933E.jpeg" />
+
