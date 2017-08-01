@@ -1,6 +1,5 @@
-# Tags - Part 3
+# Tags 3 - Semantic
 
-## Semantic Tags
 ![Semantic HTML](https://www.w3schools.com/html/img_sem_elements.gif)
 
 ### Header (not the head tag)
