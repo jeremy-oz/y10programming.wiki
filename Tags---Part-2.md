@@ -95,12 +95,14 @@ Empty lines will not create line breaks. You need to use br.
 <img  
 alt="Discovery of Gravity Waves"
 title="Gravity Wave"
+id="sci001"
 class="science"
 src="https://www.scientificamerican.com/sciam/cache/file/00C26211-1929-48CB-86D89EC8243D933E.jpeg" />
 ```
 <img  
 alt="Discovery of Gravity Waves"
 title="Gravity Wave"
+id="sci001"
 class="science"
 src="https://www.scientificamerican.com/sciam/cache/file/00C26211-1929-48CB-86D89EC8243D933E.jpeg" />
 
