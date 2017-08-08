@@ -5,8 +5,10 @@
 1. Complete your web pages.
 1. Check against the spec (spec_html1).
 1. Validate your html.
-  Use this W3C validator: [Link](https://validator.w3.org/)
-  Or use your Atom plugin [Link](https://atom.io/packages/linter-htmlhin)
+
+  * Use this W3C validator: [Link](https://validator.w3.org/)
+  * Or use your Atom plugin [Link](https://atom.io/packages/linter-htmlhin)
+
 1. Use your command line tool: cmd.exe for Windows or terminal for MacOS to find your html files (use cd)
 1. Use your python http server
 
