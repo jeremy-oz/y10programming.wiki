@@ -6,7 +6,7 @@ Welcome to the Y10 Web Design wiki!
 
 [Tags the day](Tags-the-day)
 
-[World Wide Your Web](wwyw)
+[World Wide Your Web](World-Wide-Your-Web)
 
 **Milestone 1**
 [My Online CV]
