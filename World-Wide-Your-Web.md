@@ -11,7 +11,7 @@
 1. Use your command line tool: cmd.exe for Windows or terminal for MacOS to find your html files (use cd)
 1. Use your python http server
 
-## Details:
+## Start Python Http Server:
 
 * Open to the world at port 80
 
