@@ -1,4 +1,4 @@
-# Tags - Part 1 
+# Tags - Part 1
 
 ## DOM (Document Object Model)
 
@@ -31,3 +31,6 @@ Example:
 </html>
 ```
 
+## Tags Lessons:
+
+* 
