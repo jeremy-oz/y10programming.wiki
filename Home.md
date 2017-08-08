@@ -8,6 +8,5 @@ Welcome to the Y10 Web Design wiki!
 
 [World Wide Your Web](wwyw)
 
-[Ready for the show](test1)
 **Milestone 1**
 [My Online CV]
