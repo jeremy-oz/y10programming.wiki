@@ -119,12 +119,6 @@ More information and how to use `<audio>` tag see the [link](https://developer.m
 </audio>
 ```
 
-<audio controls>
-  <source src="sounds/Chase_in_Hongkong.mp3" type="audio/mpeg" controls>
-  Your browser does not support the <code>audio</code> element.
-</audio>
-
-
 ## Video
 
 ```
@@ -136,12 +130,7 @@ More information and how to use `<audio>` tag see the [link](https://developer.m
 </video>
 ```
 
-<video width="480" controls
-  <source
-    src="videos/mechanic.mp4"
-    type="video/mp4">
-  Your browser doesn't support HTML5 video tag.
-</video>
+[See the demo of audio and video](multimedia.html)
 
 
 More information and how to use `<video>` tag see the [link](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video)
