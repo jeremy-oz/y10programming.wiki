@@ -1,4 +1,4 @@
-## [Home](wiki)
+## [Home](https://github.com/jeremy-oz/y10programming/wiki)
 ### HTML5 Tags
 1. [Intro](Tags-the-day)
 2. [Syntax](Tags-2-Syntax)
