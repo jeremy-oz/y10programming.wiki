@@ -89,9 +89,17 @@ Empty lines will not create line breaks. You need to use br.
 <img src="https://www.scientificamerican.com/sciam/cache/file/00C26211-1929-48CB-86D89EC8243D933E.jpeg" />
 
 * more attributes
+Why are we adding these attributes?
+    * alt="Discovery of Gravity Waves": show "Discovery of Gravity Waves" when images cannot be shown or downloaded.
+    * width="250": set the shown width; you can set the height.
+    * title="Gravity Wave": When you hover your mouse 
+    * id
+    * class
+
 ```
 <img  
 alt="Discovery of Gravity Waves"
+width="250"
 title="Gravity Wave"
 id="sci001"
 class="science"
