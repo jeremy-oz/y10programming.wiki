@@ -3,7 +3,7 @@
 
 ## Tag `<details>`
 
-The `<details>` tag specifies additional details that the user can view or hide on demand. The `<summary>` tag defines a **visible** heading for the <details> element.
+The `<details>` tag specifies additional details that the user can view or hide on demand. The `<summary>` tag defines a **visible** heading for the `<details>` element.
 
 <details>
   <summary>My dream</summary>
