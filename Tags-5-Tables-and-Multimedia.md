@@ -119,7 +119,10 @@ More information and how to use `<audio>` tag see the [link](https://developer.m
 </audio>
 ```
 
-<audio controls src="sounds/Chase_in_Hongkong.mp3" type="audio/mpeg">Your browser does not support the <code>audio</code> element.</audio>
+<audio controls>
+  <source src="sounds/Chase_in_Hongkong.mp3" type="audio/mpeg" controls>
+  Your browser does not support the <code>audio</code> element.
+</audio>
 
 
 ## Video
