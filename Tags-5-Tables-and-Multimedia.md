@@ -58,7 +58,7 @@ How to remember these tags:
 </table>
 
 ### More Advanced table using `<tr>`, `<th>`, `<td>` and `<caption>`
-
+```
 <table>
     <caption>ATAR Report Card</caption>
     <tr>
@@ -79,6 +79,27 @@ How to remember these tags:
         <td>38</td>
     </tr>
 </table>
+```
+
+<table>
+    <caption>ATAR Report Card</caption>
+    <tr>
+        <th>Name</td>
+        <th>Subject</td>
+        <th>Score</td>
+    </tr>
+    <tr>
+        <td>Josh</td>
+        <td>English</td>
+        <td>41</td>
+    </tr>
+    <tr>
+        <td>John</td>
+        <td>Maths</td>
+        <td>38</td>
+    </tr>
+</table>
+
 
 ## Multimedia
 
@@ -98,10 +119,7 @@ More information and how to use `<audio>` tag see the [link](https://developer.m
 </audio>
 ```
 
-<audio controls>
-  <source src="sounds/Chase_in_Hongkong.mp3" type="audio/mpeg">
-  Your browser does not support the <code>audio</code> element.
-</audio>
+<audio controls><source src="sounds/Chase_in_Hongkong.mp3" type="audio/mpeg">Your browser does not support the <code>audio</code> element.</audio>
 
 
 ## Video
