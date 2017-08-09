@@ -12,7 +12,7 @@ The `<details>` tag specifies additional details that the user can view or hide 
 </details> 
 
 
-## Tag <progress>
+## Tag `<progress>`
 
 The `<progress>` tag represents the progress of a task. 
 
