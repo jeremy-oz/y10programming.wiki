@@ -54,7 +54,7 @@ Ordered lists
 <ol>
   <li>Adelaide Crows</li>
   <li>Geelong Cats</li>
-  <li>GWS Giants<li>
+  <li>GWS Giants</li>
 </ol>
 
 ### Unordered lists
