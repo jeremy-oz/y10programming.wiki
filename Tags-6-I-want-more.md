@@ -1,7 +1,7 @@
 # Tags 6 - I want more
 
 
-## Tag <details>
+## Tag `<details>`
 
 The `<details>` tag specifies additional details that the user can view or hide on demand. The `<summary>` tag defines a **visible** heading for the <details> element.
 
