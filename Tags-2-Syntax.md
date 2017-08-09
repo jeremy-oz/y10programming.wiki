@@ -99,6 +99,7 @@ src="https://www.scientificamerican.com/sciam/cache/file/00C26211-1929-48CB-86D8
 ```
 <img  
 alt="Discovery of Gravity Waves"
+width="150"
 title="Gravity Wave"
 id="sci001"
 class="science"
