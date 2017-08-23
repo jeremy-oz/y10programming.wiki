@@ -9,4 +9,5 @@ Welcome to the Y10 Web Design wiki!
 [World Wide Your Web](World-Wide-Your-Web)
 
 **Milestone 1**
-[My Online CV]
+[Web Design Task: HTML5 - About Me](task-html5-about-me)
+
