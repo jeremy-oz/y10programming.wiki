@@ -4,7 +4,7 @@
 
 * use `<html></html> <head></head> <body></body>` pairs once only. (3 points)
     * you also need to make sure the structure is correct.
-    * ![html structure](https://raw.githubusercontent.com/jeremy-oz/y10programming/master/wiki_images/html_structure.svg)
+    * ![html structure](https://github.com/jeremy-oz/y10programming/blob/master/wiki_images/html_structure.png)
 
 * Have their name in `<h1></h1>`. (1 point)
     * use your real name
