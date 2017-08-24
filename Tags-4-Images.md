@@ -20,13 +20,13 @@
 ```
 <figure>
   <img src="JONG%20Lin.png"
-       alt="JONG Lin"
+       alt="JONG Lin">
        <figcaption>Western Bulldogs Player</figcaption>
 </figure>
 ```
 <figure>
   <img src="http://s.afl.com.au/staticfile/AFL%20Tenant/WesternBulldogs/Player%20Profiles/2017%20-%20Profiles/JONG%20Lin.png"
-       alt="JONG Lin"
+       alt="JONG Lin">
        <figcaption>Western Bulldogs Player</figcaption>
 </figure>
 
@@ -35,14 +35,14 @@
 <figure>
   <img src="JONG%20Lin.png"
        width="500px"
-       alt="JONG Lin"
+       alt="JONG Lin">
        <figcaption>Western Bulldogs Player</figcaption>
 </figure>
 ```
 <figure>
   <img src="http://s.afl.com.au/staticfile/AFL%20Tenant/WesternBulldogs/Player%20Profiles/2017%20-%20Profiles/JONG%20Lin.png"
        alt="JONG Lin"
-       width="500px"
+       width="500px">
        <figcaption>Western Bulldogs Player</figcaption>
 </figure>
 
@@ -51,7 +51,7 @@
   <img src="JONG%20Lin.png"
        width="500px"
        height="200px"
-       alt="JONG Lin"
+       alt="JONG Lin">
        <figcaption>Western Bulldogs Player</figcaption>
 </figure>
 ```
@@ -59,7 +59,7 @@
   <img src="http://s.afl.com.au/staticfile/AFL%20Tenant/WesternBulldogs/Player%20Profiles/2017%20-%20Profiles/JONG%20Lin.png"
        alt="JONG Lin"
        width="500px"
-       height="200px"
+       height="200px">
        <figcaption>Western Bulldogs Player</figcaption>
 </figure>
 
@@ -67,14 +67,14 @@
 <figure>
   <img src="JONG%20Lin.png"
        width="200%"
-       alt="JONG Lin"
+       alt="JONG Lin">
        <figcaption>Western Bulldogs Player</figcaption>
 </figure>
 ```
 <figure>
   <img src="http://s.afl.com.au/staticfile/AFL%20Tenant/WesternBulldogs/Player%20Profiles/2017%20-%20Profiles/JONG%20Lin.png"
        alt="JONG Lin"
-       width="200%"
+       width="200%">
        <figcaption>Western Bulldogs Player</figcaption>
 </figure>
 
