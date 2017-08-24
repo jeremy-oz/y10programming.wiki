@@ -4,7 +4,8 @@
 
 * use `<html></html> <head></head> <body></body>` pairs once only. (3 points)
     * you also need to make sure the structure is correct.
-    * [html structure diagram](images/html_structure.svg)
+
+<img src="images/html_structure.svg">
 
 * Have their name in `<h1></h1>`. (1 point)
     * use your real name
